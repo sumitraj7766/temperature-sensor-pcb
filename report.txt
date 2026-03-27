@@ -1,0 +1,99 @@
+Info: Processing symbol 'D1:LED_THT:LED_D3.0mm-3'.
+Info: Processing symbol 'R1:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal'.
+Info: Processing symbol 'D2:LED_THT:LED_D3.0mm-3'.
+Info: Processing symbol 'R2:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal'.
+Info: Processing symbol 'D3:LED_THT:LED_D3.0mm-3'.
+Info: Total warnings: 3, errors: 0.
+Info: Processing symbol 'J1:Connector_PinHeader_1.00mm:PinHeader_1x04_P1.00mm_Vertical_SMD_Pin1Right'.
+Info: Processing symbol 'R3:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal'.
+Changed REF** reference designator to D1.
+Changed D1 value from LED_D3.0mm-3 to LED.
+Updated D1 symbol association from  to /f7a1e03c-bcf7-4a2e-a853-45bb3cb418c4.
+Updated D1 fields.
+Updated D1 sheetname to '/'.
+Updated D1 sheetfile to 'Temperature_Sensor_LED.kicad_sch'.
+Updated D1 footprint filters to 'LED* LED_SMD:* LED_THT:*'.
+Add net GND.
+Connected D1 pin 1 to GND.
+Add net Net-(D1-A).
+Connected D1 pin 2 to Net-(D1-A).
+Added D2 (footprint 'LED_THT:LED_D3.0mm-3').
+Changed REF** reference designator to D2.
+Changed D2 value from LED_D3.0mm-3 to LED.
+Updated D2 symbol association from  to /15ada635-331a-47f1-82da-152b4f14f09a.
+Updated D2 fields.
+Updated D2 sheetname to '/'.
+Updated D2 sheetfile to 'Temperature_Sensor_LED.kicad_sch'.
+Updated D2 footprint filters to 'LED* LED_SMD:* LED_THT:*'.
+Add net Net-(D2-A).
+Connected D2 pin 2 to Net-(D2-A).
+Connected D2 pin 1 to GND.
+Added D3 (footprint 'LED_THT:LED_D3.0mm-3').
+Changed REF** reference designator to D3.
+Changed D3 value from LED_D3.0mm-3 to LED.
+Updated D3 symbol association from  to /e30c03d4-55fa-4fb1-8444-f94fc7df04f9.
+Updated D3 fields.
+Updated D3 sheetname to '/'.
+Updated D3 sheetfile to 'Temperature_Sensor_LED.kicad_sch'.
+Updated D3 footprint filters to 'LED* LED_SMD:* LED_THT:*'.
+Connected D3 pin 1 to GND.
+Add net Net-(D3-A).
+Connected D3 pin 2 to Net-(D3-A).
+Added J1 (footprint 'Connector_PinHeader_1.00mm:PinHeader_1x04_P1.00mm_Vertical_SMD_Pin1Right').
+Changed REF** reference designator to J1.
+Changed J1 value from PinHeader_1x04_P1.00mm_Vertical_SMD_Pin1Right to Conn_01x04_Socket.
+Updated J1 symbol association from  to /0aea0c51-e59a-40b8-a10e-627dfbb2be90.
+Updated J1 fields.
+Updated J1 sheetname to '/'.
+Updated J1 sheetfile to 'Temperature_Sensor_LED.kicad_sch'.
+Updated J1 footprint filters to 'Connector*:*_1x??_*'.
+Add net unconnected-(J1-Pin_4-Pad4).
+Connected J1 pin 4 to unconnected-(J1-Pin_4-Pad4).
+Add net unconnected-(J1-Pin_2-Pad2).
+Connected J1 pin 2 to unconnected-(J1-Pin_2-Pad2).
+Add net unconnected-(J1-Pin_1-Pad1).
+Connected J1 pin 1 to unconnected-(J1-Pin_1-Pad1).
+Add net unconnected-(J1-Pin_3-Pad3).
+Connected J1 pin 3 to unconnected-(J1-Pin_3-Pad3).
+Added R1 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal').
+Changed REF** reference designator to R1.
+Changed R1 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal to R.
+Updated R1 symbol association from  to /33790b72-1e95-4c1e-91ec-6fb705209cfd.
+Updated R1 fields.
+Updated R1 sheetname to '/'.
+Updated R1 sheetfile to 'Temperature_Sensor_LED.kicad_sch'.
+Updated R1 footprint filters to 'R_*'.
+Add net unconnected-(R1-Pad2).
+Connected R1 pin 2 to unconnected-(R1-Pad2).
+Connected R1 pin 1 to Net-(D1-A).
+Added R2 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal').
+Changed R2 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal to R.
+Updated R2 symbol association from  to /ccccfcdf-0192-4756-a6c0-73e51057d82f.
+Updated R2 fields.
+Updated R2 sheetname to '/'.
+Updated R2 sheetfile to 'Temperature_Sensor_LED.kicad_sch'.
+Updated R2 footprint filters to 'R_*'.
+Connected R2 pin 1 to Net-(D2-A).
+Add net unconnected-(R2-Pad2).
+Connected R2 pin 2 to unconnected-(R2-Pad2).
+Added D1 (footprint 'LED_THT:LED_D3.0mm-3').
+Added R3 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal').
+Changed REF** reference designator to R2.
+Changed R3 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal to R.
+Updated R3 symbol association from  to /404689ae-4614-4049-989e-d2b0a49756c5.
+Updated R3 fields.
+Updated R3 sheetname to '/'.
+Updated R3 sheetfile to 'Temperature_Sensor_LED.kicad_sch'.
+Updated R3 footprint filters to 'R_*'.
+Connected R3 pin 1 to Net-(D3-A).
+Add net unconnected-(R3-Pad2).
+Connected R3 pin 2 to unconnected-(R3-Pad2).
+
+
+Changed REF** reference designator to R3.
+Warning: No net found for component D2 pad 3 (no pin 3 in symbol).
+Warning: No net found for component D3 pad 3 (no pin 3 in symbol).
+Warning: No net found for component D1 pad 3 (no pin 3 in symbol).
+
+
+Info: Total warnings: 3, errors: 0.

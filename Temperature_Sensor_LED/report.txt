@@ -1,0 +1,47 @@
+Info: Processing symbol '0.4V1:Package_SO:SOIC-8_7.5x5.85mm_P1.27mm'.
+Info: Total warnings: 5, errors: 0.
+Info: Processing symbol 'D1:LED_THT:LED_D5.0mm'.
+Info: Processing symbol 'R1:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal'.
+Added 0.4V1 (footprint 'Package_SO:SOIC-8_7.5x5.85mm_P1.27mm').
+Changed REF** reference designator to 0.4V1.
+Changed 0.4V1 value from SOIC-8_7.5x5.85mm_P1.27mm to LM358.
+Updated 0.4V1 symbol association from  to /92476feb-7ed6-43a9-8461-6fdbe840f962.
+Updated 0.4V1 fields.
+Updated 0.4V1 sheetname to '/'.
+Updated 0.4V1 sheetfile to 'Temperature_Sensor_LED.kicad_sch'.
+Updated 0.4V1 footprint filters to 'SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* TO*99* OnSemi*Micro8* TSSOP*3x3mm*P0.65mm* TSSOP*4.4x3mm*P0.65mm* MSOP*3x3mm*P0.65mm* SSOP*3.9x4.9mm*P0.635mm* LFCSP*2x2mm*P0.5mm* *SIP* SOIC*5.3x6.2mm*P1.27mm*'.
+Add net 5v.
+Connected 0.4V1 pin 2 to 5v.
+Add net Net-(0.4V1-Pad1).
+Connected 0.4V1 pin 1 to Net-(0.4V1-Pad1).
+
+
+Updated R1 footprint filters to 'R_*'.
+Connected 0.4V1 pin 3 to 5v.
+Added D1 (footprint 'LED_THT:LED_D5.0mm').
+Changed REF** reference designator to D1.
+Changed D1 value from LED_D5.0mm to LED.
+Updated D1 symbol association from  to /3b8e64d8-135f-41e6-be84-af616ad79bf0.
+Updated D1 fields.
+Updated D1 sheetname to '/'.
+Updated D1 sheetfile to 'Temperature_Sensor_LED.kicad_sch'.
+Updated D1 footprint filters to 'LED* LED_SMD:* LED_THT:*'.
+Connected D1 pin 1 to 5v.
+Connected D1 pin 2 to 5v.
+Added R1 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal').
+Changed REF** reference designator to R1.
+Updated R1 symbol association from  to /2ae60f39-ee3e-486b-b03a-29a986c840f6.
+Updated R1 fields.
+Updated R1 sheetname to '/'.
+Updated R1 sheetfile to 'Temperature_Sensor_LED.kicad_sch'.
+Changed R1 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal to 220.
+Connected R1 pin 1 to Net-(0.4V1-Pad1).
+Connected R1 pin 2 to 5v.
+Warning: No net found for component 0.4V1 pad 8 (no pin 8 in symbol).
+Warning: No net found for component 0.4V1 pad 7 (no pin 7 in symbol).
+Warning: No net found for component 0.4V1 pad 4 (no pin 4 in symbol).
+Warning: No net found for component 0.4V1 pad 5 (no pin 5 in symbol).
+Warning: No net found for component 0.4V1 pad 6 (no pin 6 in symbol).
+
+
+Info: Total warnings: 5, errors: 0.
